@@ -45,8 +45,6 @@ I'm an aspiring Full Stack Web Developer passionate about building modern web ap
 
 ## 📫 Connect with Me
 
-LinkedIn:
-(Your LinkedIn Link)
+LinkedIn: https://www.linkedin.com/in/bhaurao-chavan
 
-Email:
-(Your Email)
+Email: chavanbhaurao5@gmail.com
