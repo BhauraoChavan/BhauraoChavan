@@ -1,16 +1,16 @@
-# Hi 👋 I'm Bhaurao Chavan
+# Hi,  I'm BhauRao Chavan
 
 ## 💻 About Me
 
 I'm an aspiring Full Stack Web Developer passionate about building modern web applications.
 
-🌱 Currently learning MERN Stack
+ Currently learning MERN Stack
 
-🚀 Working on real-world projects to improve my development skills.
+ Working on real-world projects to improve my development skills.
 
 ---
 
-## 🚀 Tech Stack
+##  Tech Stack
 
 - HTML5
 - CSS3
